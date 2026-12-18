@@ -1,0 +1,9 @@
+# v6 render pipeline (Windows, Python 3.10 tested)
+Pillow>=12.0
+numpy>=2.0
+
+# only needed for collage_hand.py --build-masks (silhouette cleanup)
+scipy>=1.13
+
+# only needed for scripts/make_timeline_sheet.py (contact sheet helper)
+opencv-python>=4.8

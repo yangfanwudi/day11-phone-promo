@@ -1,0 +1,34 @@
+{
+  "press": {
+    "file": "press.png",
+    "src": "hand-raw-p2-press-01.png",
+    "tip": [
+      192,
+      192
+    ],
+    "size": [
+      1600,
+      1600
+    ],
+    "wrist": [
+      1204,
+      1599
+    ]
+  },
+  "drag": {
+    "file": "drag.png",
+    "src": "hand-raw-d1-drag-02.png",
+    "tip": [
+      192,
+      192
+    ],
+    "size": [
+      1600,
+      1600
+    ],
+    "wrist": [
+      1108,
+      1552
+    ]
+  }
+}
