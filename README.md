@@ -4,9 +4,9 @@
 
 一个可复现的 16:9 手机 App 概念宣传片参考包：纸/印刷视觉语言、点阵字、石墨色样机、硬切 macro 光标点击、复古拼贴手，以及克制的交互音效。
 
-![关键帧：手机样机](./previews/06-手机-9.6s.png)
-![关键帧：手拨轮](./previews/07-手拨轮-11.3s.png)
-![关键帧：四屏](./previews/14-四屏-30.5s.png)
+![关键帧：手机样机](https://cdn.jsdelivr.net/gh/yangfanwudi/day11-phone-promo@0caac326677e2ab39b6a43c003bd10ac72d17869/previews/06-%E6%89%8B%E6%9C%BA-9.6s.png)
+![关键帧：手拨轮](https://cdn.jsdelivr.net/gh/yangfanwudi/day11-phone-promo@0caac326677e2ab39b6a43c003bd10ac72d17869/previews/07-%E6%89%8B%E6%8B%A8%E8%BD%AE-11.3s.png)
+![关键帧：四屏](https://cdn.jsdelivr.net/gh/yangfanwudi/day11-phone-promo@0caac326677e2ab39b6a43c003bd10ac72d17869/previews/14-%E5%9B%9B%E5%B1%8F-30.5s.png)
 
 ## 成片
 
